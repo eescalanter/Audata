@@ -1,0 +1,45 @@
+AUDATA: DEL MITO A LA IMAGEN
+Versión de trabajo del microsite. 29 de diciembre de 2026.
+
+CONTENIDO
+- index.html: página principal
+- style.css: estética y diseño adaptable
+- script.js: navegación, pestañas, galerías, ventanas e interacciones
+- assets/: imágenes originales enviadas por la autora
+- video/: vídeos de demostración disponibles en el chat
+
+VÍDEOS IMPORTANTÍSIMO
+La conversación no contenía ambos episodios finales completos.
+Para poder ver funcionando los reproductores, se incluyen:
+- video/episodio-01-fragmento.mp4: fragmento de una escena de Magnific, no episodio 1 completo.
+- video/episodio-02-borrador-sin-voz.mp4: montaje provisional de 118 segundos,
+  reducido de tamaño, SIN VOZ. No es el episodio 2 definitivo.
+
+ANTES DE PUBLICAR:
+1. Exporta ambos vídeos definitivos en MP4 (vídeo H.264, audio AAC).
+2. Sustituye los dos MP4 actuales por los definitivos (puedes usar los nombres actuales).
+3. Abre script.js y cambia los mensajes de aviso en episodes[1].notice
+   y episodes[2].notice por 'Episodio completo' o el texto que desees.
+4. Comprueba el tamaño de cada MP4 (GitHub rechaza ficheros de más de 100 MiB
+   en la subida habitual; conviene apuntar a menos de 80 MiB por archivo).
+5. Revisa y aprueba los textos de todo el sitio antes de publicar.
+
+CÓMO VER LA WEB
+En ordenador: haz doble clic en index.html (Chrome, Firefox o Edge).
+Si un navegador restringe alguna característica en modo archivo, sirve la carpeta
+con un servidor local: python -m http.server 8000, y entra en http://localhost:8000.
+
+PUBLICAR EN GITHUB PAGES
+1. Crea un repositorio público, por ejemplo 'audata'.
+2. Descomprime el ZIP y sube el CONTENIDO de la carpeta, no la carpeta contenedora.
+3. En Settings > Pages, selecciona Deploy from a branch, main y /(root).
+4. Abre https://TU-USUARIO.github.io/audata/
+5. Comprueba los reproductores, imágenes, menús y enlaces.
+
+NOTAS DE EDICIÓN
+- El microsite no requiere React, servidores, base de datos ni cuentas de terceros.
+- Google Fonts solo se carga si tienes conexión: hay tipografías de reserva.
+- Las imágenes son las originales, no ilustraciones generadas como maquetas.
+- La referencia de nombre histórico y los textos deben cotejarse con la memoria
+  de la autora antes de publicar la versión final.
+- Las ilustraciones y el contenido publicado serán visibles públicamente.
