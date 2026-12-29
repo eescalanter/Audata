@@ -1,45 +1,33 @@
-AUDATA: DEL MITO A LA IMAGEN
-Versión de trabajo del microsite. 29 de diciembre de 2026.
+AUDATA: DEL MITO A LA IMAGEN - VERSION 2 FINAL
 
-CONTENIDO
-- index.html: página principal
-- style.css: estética y diseño adaptable
-- script.js: navegación, pestañas, galerías, ventanas e interacciones
-- assets/: imágenes originales enviadas por la autora
-- video/: vídeos de demostración disponibles en el chat
+La web es completamente estatica: index.html, style.css, script.js, assets/ y video/.
 
-VÍDEOS IMPORTANTÍSIMO
-La conversación no contenía ambos episodios finales completos.
-Para poder ver funcionando los reproductores, se incluyen:
-- video/episodio-01-fragmento.mp4: fragmento de una escena de Magnific, no episodio 1 completo.
-- video/episodio-02-borrador-sin-voz.mp4: montaje provisional de 118 segundos,
-  reducido de tamaño, SIN VOZ. No es el episodio 2 definitivo.
+VIDEOS DEFINITIVOS INCLUIDOS:
+- video/episodio-01-final.mp4: El origen de la humanidad (1 min 34 s).
+- video/episodio-02-final.mp4: Las edades de la humanidad (2 min 03 s).
+Ambos contienen pistas de video y audio y estan comprimidos para GitHub Pages.
 
-ANTES DE PUBLICAR:
-1. Exporta ambos vídeos definitivos en MP4 (vídeo H.264, audio AAC).
-2. Sustituye los dos MP4 actuales por los definitivos (puedes usar los nombres actuales).
-3. Abre script.js y cambia los mensajes de aviso en episodes[1].notice
-   y episodes[2].notice por 'Episodio completo' o el texto que desees.
-4. Comprueba el tamaño de cada MP4 (GitHub rechaza ficheros de más de 100 MiB
-   en la subida habitual; conviene apuntar a menos de 80 MiB por archivo).
-5. Revisa y aprueba los textos de todo el sitio antes de publicar.
+CAMBIOS INCLUIDOS
+- Navegacion de portada con las ilustraciones originales de Audata.
+- El proyecto: texto e imagen alineados, sin huecos ni corte de la vasija.
+- Boceto del pasillo a ilustracion coloreada al pasar el cursor o tocar.
+- Imagen del humano mirando al paisaje en la tarjeta del episodio 1.
+- Edad de Plata: ilustracion Plata-web original con proporcion conservada.
+- Edad de los Heroes: Heracles en el panel de edad.
+- El proceso creativo: espacios y storyboard alineados.
+- Laboratorio, pestana Personajes: ilustracion individual de Heracles.
+- Galeria de personajes con material original.
+- Bibliografia completa (8 entradas) con enlaces, segun la memoria R3.
+- Videos finales incrustados en ambos episodios.
+- Clip real de proceso en la pestaña Animacion: construccion de la polis griega.
 
-CÓMO VER LA WEB
-En ordenador: haz doble clic en index.html (Chrome, Firefox o Edge).
-Si un navegador restringe alguna característica en modo archivo, sirve la carpeta
-con un servidor local: python -m http.server 8000, y entra en http://localhost:8000.
+PARA PUBLICAR EN GITHUB PAGES
+1. Descomprime este ZIP.
+2. En tu repositorio Audata, sustituye los archivos y carpetas de la raiz por los de este ZIP.
+3. NO subas la carpeta contenedora. index.html debe quedar en la raiz.
+4. Ve a Settings > Pages, selecciona Deploy from a branch, main, /(root).
+5. Abre https://eescalanter.github.io/Audata/ y fuerza la recarga (Ctrl+F5).
+6. Comprueba los reproductores, la pestaña Personajes, la comparacion al pasar el cursor y los enlaces de bibliografia.
 
-PUBLICAR EN GITHUB PAGES
-1. Crea un repositorio público, por ejemplo 'audata'.
-2. Descomprime el ZIP y sube el CONTENIDO de la carpeta, no la carpeta contenedora.
-3. En Settings > Pages, selecciona Deploy from a branch, main y /(root).
-4. Abre https://TU-USUARIO.github.io/audata/
-5. Comprueba los reproductores, imágenes, menús y enlaces.
-
-NOTAS DE EDICIÓN
-- El microsite no requiere React, servidores, base de datos ni cuentas de terceros.
-- Google Fonts solo se carga si tienes conexión: hay tipografías de reserva.
-- Las imágenes son las originales, no ilustraciones generadas como maquetas.
-- La referencia de nombre histórico y los textos deben cotejarse con la memoria
-  de la autora antes de publicar la versión final.
-- Las ilustraciones y el contenido publicado serán visibles públicamente.
+El microsite no requiere YouTube ni servicios de terceros para el video.
+La vista previa de la tarjeta del episodio 1 es un fotograma original del video del humano mirando al paisaje.
