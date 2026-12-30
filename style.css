@@ -128,3 +128,121 @@
 @media(max-width:1050px){.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.inspiration-gallery img{height:240px}}
 @media(max-width:900px){.vase-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.vase-visual{height:260px}}
 @media(max-width:620px){.vase-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.vase-visual{height:210px}.vase-name{font-size:1.04rem;min-height:54px}.vase-arrow{width:40px;height:40px}.inspiration-gallery{grid-template-columns:1fr}.inspiration-gallery img{height:280px}.bib-group summary{flex-direction:row;gap:8px;align-items:center;padding:18px 4px}.bib-group summary>span:first-child{flex:1;min-width:0}.bib-group summary .bib-count{white-space:normal;text-align:right;max-width:85px}.character-tile>span{font-size:1rem;min-height:66px}.character-tile .tile-image{height:210px}.experiment-images.two,.experiment-images.three{grid-template-columns:1fr}.experiment-images img{height:260px}.experiment-section{padding:26px 20px}.tools-grid{grid-template-columns:1fr}.footer{align-items:flex-start;flex-direction:column}}
+
+
+/* R4 - 30/12/2026: ajustes de encuadre y navegacion de vasijas.
+   Prioridad: conservar las ilustraciones originales completas. */
+
+/* Las cinco vasijas tienen una celda propia: ningun fragmento se introduce
+   en la celda vecina y los titulos nunca se superponen a su base. */
+.gateway .vase-nav {
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:clamp(16px,2.4vw,36px);
+  max-width:1160px;
+  width:100%;
+  margin-inline:auto;
+  align-items:start;
+}
+.gateway .vase-link {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  min-width:0;
+  width:100%;
+  overflow:hidden;
+  padding:0 6px 6px;
+  box-sizing:border-box;
+  text-align:center;
+  isolation:isolate;
+}
+.gateway .vase-visual,
+.gateway .vase-link:first-child .vase-visual,
+.gateway .vase-link:nth-child(4) .vase-visual {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  height:238px;
+  flex:0 0 238px;
+  overflow:hidden;
+  padding:8px 3px 4px;
+  box-sizing:border-box;
+  background:transparent;
+  border:0;
+  box-shadow:none;
+}
+.gateway .vase-visual img {
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:100%;
+  min-width:0;
+  object-fit:contain;
+  object-position:center;
+}
+.gateway .vase-link .vase-name {
+  display:block;
+  position:relative;
+  width:100%;
+  min-height:60px;
+  margin:12px 0 0;
+  padding:0 2px;
+  line-height:1.28;
+  z-index:1;
+}
+.gateway .vase-link .vase-arrow {
+  flex:0 0 42px;
+  margin-top:8px;
+}
+
+/* Laboratorio: se muestra el fotograma ENTERO, centrado, sin zoom ni recorte.
+   Se reserva mas alto para los recursos verticales de 9:16. */
+.studio-lab .lab-columns {align-items:stretch}
+.studio-lab .lab-card {display:flex;flex-direction:column;min-width:0}
+.studio-lab .lab-photo {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  width:100%;
+  height:350px;
+  padding:12px;
+  box-sizing:border-box;
+  overflow:hidden;
+  background:#f7f2eb;
+}
+.studio-lab .lab-card:nth-child(2) .lab-photo {background:#0e0d0c}
+.studio-lab .lab-photo img,
+.studio-lab .lab-photo video {
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:100%;
+  min-width:0;
+  min-height:0;
+  object-fit:contain;
+  object-position:center center;
+  margin:auto;
+}
+.studio-lab .lab-photo video {width:100%;height:100%;background:#151312}
+.studio-lab .lab-content {flex:1}
+
+@media (max-width:900px) {
+  .gateway .vase-nav {grid-template-columns:repeat(3,minmax(0,1fr));max-width:720px;gap:25px}
+  .gateway .vase-visual,.gateway .vase-link:first-child .vase-visual,.gateway .vase-link:nth-child(4) .vase-visual {height:245px;flex-basis:245px}
+}
+@media (max-width:620px) {
+  .gateway .vase-nav {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  .gateway .vase-link {padding-inline:3px}
+  .gateway .vase-visual,.gateway .vase-link:first-child .vase-visual,.gateway .vase-link:nth-child(4) .vase-visual {height:188px;flex-basis:188px;padding:4px}
+  .gateway .vase-link .vase-name {margin-top:8px;min-height:54px;font-size:1.04rem}
+  .gateway .vase-link .vase-arrow {margin-top:6px;flex-basis:40px}
+  .studio-lab .lab-photo {height:290px;padding:12px}
+}
+@media (max-width:380px) {
+  .gateway .vase-visual,.gateway .vase-link:first-child .vase-visual,.gateway .vase-link:nth-child(4) .vase-visual {height:165px;flex-basis:165px}
+}

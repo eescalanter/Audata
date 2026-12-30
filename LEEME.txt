@@ -1,33 +1,32 @@
-AUDATA: DEL MITO A LA IMAGEN - VERSION 2 FINAL
+AUDATA: DEL MITO A LA IMAGEN - VERSION 3 (CORRECCIONES DE MAQUETACION)
 
-La web es completamente estatica: index.html, style.css, script.js, assets/ y video/.
+PAQUETE COMPLETO PARA GITHUB PAGES
+Incluye el sitio original de la version V3, sin quitar secciones, imagenes, bibliografia ni videos.
 
-VIDEOS DEFINITIVOS INCLUIDOS:
-- video/episodio-01-final.mp4: El origen de la humanidad (1 min 34 s).
-- video/episodio-02-final.mp4: Las edades de la humanidad (2 min 03 s).
-Ambos contienen pistas de video y audio y estan comprimidos para GitHub Pages.
+CAMBIOS DE ESTA VERSION:
+1. En Del boceto a la pantalla: imagenes y videos de Spaces, Animacion y Montaje
+   centrados con object-fit:contain, ajustados al espacio sin recorte y con
+   area de visualizacion mas alta para los originales verticales.
+2. En la navegacion de cinco vasijas: miniaturas mas contenidas, limitadas
+   a su propia celda y sin fragmentos visibles de vasijas vecinas.
+3. Titulos de las vasijas debajo de las imagenes, con espacio separado para
+   el boton de la ramita de olivo.
+4. Maquetacion responsive conservada en escritorio, tableta y movil.
+5. Se conservan el comparador boceto-color, la galeria, las cinco edades,
+   las dos obras audiovisuales, los enlaces bibliograficos, las interacciones
+   y la navegacion existentes.
 
-CAMBIOS INCLUIDOS
-- Navegacion de portada con las ilustraciones originales de Audata.
-- El proyecto: texto e imagen alineados, sin huecos ni corte de la vasija.
-- Boceto del pasillo a ilustracion coloreada al pasar el cursor o tocar.
-- Imagen del humano mirando al paisaje en la tarjeta del episodio 1.
-- Edad de Plata: ilustracion Plata-web original con proporcion conservada.
-- Edad de los Heroes: Heracles en el panel de edad.
-- El proceso creativo: espacios y storyboard alineados.
-- Laboratorio, pestana Personajes: ilustracion individual de Heracles.
-- Galeria de personajes con material original.
-- Bibliografia completa (8 entradas) con enlaces, segun la memoria R3.
-- Videos finales incrustados en ambos episodios.
-- Clip real de proceso en la pestaña Animacion: construccion de la polis griega.
+VIDEOS INCLUIDOS:
+- video/episodio-01-final.mp4
+- video/episodio-02-final.mp4
+- video/escena-polis-proceso.mp4
 
-PARA PUBLICAR EN GITHUB PAGES
-1. Descomprime este ZIP.
-2. En tu repositorio Audata, sustituye los archivos y carpetas de la raiz por los de este ZIP.
-3. NO subas la carpeta contenedora. index.html debe quedar en la raiz.
-4. Ve a Settings > Pages, selecciona Deploy from a branch, main, /(root).
-5. Abre https://eescalanter.github.io/Audata/ y fuerza la recarga (Ctrl+F5).
-6. Comprueba los reproductores, la pestaña Personajes, la comparacion al pasar el cursor y los enlaces de bibliografia.
-
-El microsite no requiere YouTube ni servicios de terceros para el video.
-La vista previa de la tarjeta del episodio 1 es un fotograma original del video del humano mirando al paisaje.
+PARA REEMPLAZAR LA WEB EN GITHUB:
+1. Descarga y descomprime el ZIP.
+2. En el repositorio de GitHub, elimina/reemplaza los archivos antiguos de
+   la raiz (index.html, style.css, script.js, assets/, video/, LEEME.txt).
+3. Sube el CONTENIDO de la carpeta, no la carpeta contenedora.
+4. Comprueba que index.html esta directamente en la raiz del repositorio.
+5. Espera al despliegue de Pages y recarga con Ctrl+F5.
+6. Comprueba la portada, las cinco vasijas, las pestanas de laboratorio,
+   la galeria, el hover/tap del pasillo y ambos reproductores.
