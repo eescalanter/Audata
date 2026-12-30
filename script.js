@@ -70,4 +70,4 @@ showCharacters('all');
 
 // Comparación del storyboard con la escena coloreada. En dispositivos táctiles se alterna con un toque.
 const comparePasillo=$('#pasilloCompare');
-if(comparePasillo){comparePasillo.addEventListener('click',()=>{const active=comparePasillo.classList.toggle('show-after');comparePasillo.setAttribute('aria-pressed',String(active));});}
+if(comparePasillo){comparePasillo.addEventListener('click',()=>{const active=comparePasillo.dataset.state!=='after';comparePasillo.dataset.state=active?'after':'before';comparePasillo.classList.toggle('show-after',active);comparePasillo.setAttribute('aria-pressed',String(active));});}
